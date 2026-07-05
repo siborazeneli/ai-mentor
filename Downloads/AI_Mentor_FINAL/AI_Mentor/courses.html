@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kurse | AI Mentor</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+</head>
+<body>
+  <div class="dashboard-layout">
+    <aside class="sidebar">
+  <div class="sidebar-logo"><i class="fa-solid fa-brain"></i><span>AI Mentor</span></div>
+  <nav class="sidebar-menu">
+    <a href="dashboard.html" class="menu-item "><i class="fa-solid fa-house"></i><span>Dashboard</span></a>
+    <a href="courses.html" class="menu-item active"><i class="fa-solid fa-book-open"></i><span>Kurse</span></a>
+    <a href="chatbot.html" class="menu-item "><i class="fa-solid fa-robot"></i><span>AI Chat</span></a>
+    <a href="pdf-chat.html" class="menu-item "><i class="fa-solid fa-file-pdf"></i><span>PDF Chat</span></a>
+    <a href="quiz.html" class="menu-item "><i class="fa-solid fa-circle-question"></i><span>Quiz AI</span></a>
+    <a href="language-tutor.html" class="menu-item "><i class="fa-solid fa-language"></i><span>Language Tutor</span></a>
+    <a href="analytics.html" class="menu-item "><i class="fa-solid fa-chart-line"></i><span>Analytics</span></a>
+    <a href="settings.html" class="menu-item "><i class="fa-solid fa-gear"></i><span>Settings</span></a>
+  </nav>
+  <button class="logout-btn" onclick="logoutUser()"><i class="fa-solid fa-right-from-bracket"></i><span>Dil</span></button>
+</aside>
+    <main class="dashboard-main">
+      <button class="back-btn" onclick="history.back()"><i class="fa-solid fa-arrow-left"></i>Kthehu pas</button>
+      <header class="dashboard-header"><div><p class="dashboard-label">Biblioteka e lëndëve</p><h1>Kurse</h1></div><div class="header-actions">
+  <div class="notification-wrapper">
+    <button class="notification-btn" id="notificationBtn"><i class="fa-solid fa-bell"></i></button>
+    <div class="notifications-panel" id="notificationsPanel">
+      <h4>Njoftime</h4>
+      <p>Ke një kuiz të rekomanduar për sot.</p>
+      <p>Progresi javor është përmirësuar me 12%.</p>
+      <p>AI Mentor sugjeron të përsërisësh temat e SQL.</p>
+    </div>
+  </div>
+  <div class="profile-wrapper">
+    <button class="profile-button" id="profileBtn"><span data-user-initial>S</span></button>
+    <div class="profile-panel" id="profilePanel">
+      <h4 data-user-name>Student</h4>
+      <p data-user-email>student@example.com</p>
+      <a href="settings.html">Profili</a>
+      <button onclick="logoutUser()">Dil</button>
+    </div>
+  </div>
+</div></header>
+      <section class="dashboard-section active-section">
+        <div class="course-directory-hero"><h2>Kurse mësimore</h2><p>Zgjidh një lëndë për të parë kapitujt kryesorë dhe për të vazhduar studimin.</p><div class="course-search-box"><i class="fa-solid fa-magnifying-glass"></i><input id="courseSearch" type="text" placeholder="Kërko lëndë..." /></div></div><div class="course-cards course-directory-grid"><a href="course-detail.html?id=databaza" class="learning-card course-directory-card" data-course-card><i class="fa-solid fa-database"></i><h3>Databaza</h3><p>Modelim i të dhënave, SQL dhe normalizim.</p><div class="chapter-tags"><span>Modelet relacionale dhe ERD</span><span>SQL: SELECT, JOIN dhe GROUP BY</span><span>Normalizimi dhe integriteti i të dhënave</span></div><div class="progress-bar"><span style="width:80%"></span></div><small>Hap kursin</small></a>
+<a href="course-detail.html?id=programim-web" class="learning-card course-directory-card" data-course-card><i class="fa-solid fa-code"></i><h3>Programim në Web</h3><p>Ndërtim faqesh dhe aplikacionesh me HTML, CSS dhe JavaScript.</p><div class="chapter-tags"><span>Struktura HTML dhe semantika</span><span>CSS layout dhe responsive design</span><span>JavaScript dhe DOM</span></div><div class="progress-bar"><span style="width:87%"></span></div><small>Hap kursin</small></a>
+<a href="course-detail.html?id=java" class="learning-card course-directory-card" data-course-card><i class="fa-solid fa-mug-hot"></i><h3>Java</h3><p>Konceptet bazë të programimit të orientuar nga objektet.</p><div class="chapter-tags"><span>Klasa, objekte dhe metoda</span><span>Trashëgimia dhe polimorfizmi</span><span>Collections dhe exception handling</span></div><div class="progress-bar"><span style="width:59%"></span></div><small>Hap kursin</small></a>
+<a href="course-detail.html?id=cpp" class="learning-card course-directory-card" data-course-card><i class="fa-solid fa-terminal"></i><h3>Programim C++</h3><p>Bazat e gjuhës C++ dhe strukturimi i programeve.</p><div class="chapter-tags"><span>Variablat, ciklet dhe funksionet</span><span>Pointer-at dhe referencat</span><span>Klasa dhe objekte</span></div><div class="progress-bar"><span style="width:66%"></span></div><small>Hap kursin</small></a>
+<a href="course-detail.html?id=mikroekonomi" class="learning-card course-directory-card" data-course-card><i class="fa-solid fa-chart-pie"></i><h3>Mikroekonomi</h3><p>Analizë e sjelljes së konsumatorit, firmës dhe tregjeve.</p><div class="chapter-tags"><span>Kërkesa dhe oferta</span><span>Elasticiteti</span><span>Kostot dhe strukturat e tregut</span></div><div class="progress-bar"><span style="width:73%"></span></div><small>Hap kursin</small></a>
+<a href="course-detail.html?id=makroekonomi" class="learning-card course-directory-card" data-course-card><i class="fa-solid fa-globe"></i><h3>Makroekonomi</h3><p>Treguesit kryesorë ekonomikë dhe politikat makroekonomike.</p><div class="chapter-tags"><span>PBB dhe inflacioni</span><span>Papunësia</span><span>Politika fiskale dhe monetare</span></div><div class="progress-bar"><span style="width:80%"></span></div><small>Hap kursin</small></a>
+<a href="course-detail.html?id=drejtim-financiar" class="learning-card course-directory-card" data-course-card><i class="fa-solid fa-coins"></i><h3>Drejtim Financiar</h3><p>Vendimmarrje financiare, buxhetim dhe analizë investimesh.</p><div class="chapter-tags"><span>Pasqyrat financiare</span><span>Vlera në kohë e parasë</span><span>Vendimet e investimit</span></div><div class="progress-bar"><span style="width:87%"></span></div><small>Hap kursin</small></a>
+<a href="course-detail.html?id=kontabilitet" class="learning-card course-directory-card" data-course-card><i class="fa-solid fa-calculator"></i><h3>Kontabilitet</h3><p>Regjistrimi dhe interpretimi i informacionit financiar.</p><div class="chapter-tags"><span>Bilanci dhe pasqyra e të ardhurave</span><span>Debi dhe kredi</span><span>Cikli kontabël</span></div><div class="progress-bar"><span style="width:59%"></span></div><small>Hap kursin</small></a>
+<a href="course-detail.html?id=business-english" class="learning-card course-directory-card" data-course-card><i class="fa-solid fa-language"></i><h3>Business English</h3><p>Terminologji dhe komunikim profesional në anglisht.</p><div class="chapter-tags"><span>Business vocabulary</span><span>Emails and reports</span><span>Presentations and meetings</span></div><div class="progress-bar"><span style="width:66%"></span></div><small>Hap kursin</small></a>
+<a href="course-detail.html?id=matematike-zbatuar" class="learning-card course-directory-card" data-course-card><i class="fa-solid fa-square-root-variable"></i><h3>Matematikë e Zbatuar</h3><p>Konceptet matematikore të përdorura në ekonomi dhe informatikë.</p><div class="chapter-tags"><span>Funksionet dhe limitet</span><span>Derivatet</span><span>Optimizimi</span></div><div class="progress-bar"><span style="width:73%"></span></div><small>Hap kursin</small></a>
+<a href="course-detail.html?id=statistike-zbatuar" class="learning-card course-directory-card" data-course-card><i class="fa-solid fa-chart-column"></i><h3>Statistikë e Zbatuar</h3><p>Analizë e të dhënave, probabilitet dhe inferencë statistikore.</p><div class="chapter-tags"><span>Statistika përshkruese</span><span>Probabiliteti</span><span>Testimi i hipotezave</span></div><div class="progress-bar"><span style="width:80%"></span></div><small>Hap kursin</small></a>
+<a href="course-detail.html?id=ekonometri" class="learning-card course-directory-card" data-course-card><i class="fa-solid fa-chart-line"></i><h3>Ekonometri</h3><p>Përdorimi i modeleve statistikore për analizë ekonomike.</p><div class="chapter-tags"><span>Regresioni linear</span><span>Vlerësimi i parametrave</span><span>Interpretimi i rezultateve</span></div><div class="progress-bar"><span style="width:87%"></span></div><small>Hap kursin</small></a>
+<a href="course-detail.html?id=strukture-te-dhenash" class="learning-card course-directory-card" data-course-card><i class="fa-solid fa-diagram-project"></i><h3>Strukturë të Dhënash</h3><p>Organizimi efikas i të dhënave në programe.</p><div class="chapter-tags"><span>Array dhe linked lists</span><span>Stacks dhe queues</span><span>Trees dhe graphs</span></div><div class="progress-bar"><span style="width:59%"></span></div><small>Hap kursin</small></a>
+<a href="course-detail.html?id=algoritmike" class="learning-card course-directory-card" data-course-card><i class="fa-solid fa-sitemap"></i><h3>Algoritmikë</h3><p>Projektimi dhe analiza e algoritmeve.</p><div class="chapter-tags"><span>Kompleksiteti kohor</span><span>Sorting dhe searching</span><span>Rekursioni dhe divide and conquer</span></div><div class="progress-bar"><span style="width:66%"></span></div><small>Hap kursin</small></a>
+<a href="course-detail.html?id=marketing" class="learning-card course-directory-card" data-course-card><i class="fa-solid fa-bullhorn"></i><h3>Marketing</h3><p>Strategji për analizën e tregut dhe komunikimin me klientët.</p><div class="chapter-tags"><span>Segmentimi i tregut</span><span>Marketing mix</span><span>Branding dhe komunikim</span></div><div class="progress-bar"><span style="width:73%"></span></div><small>Hap kursin</small></a>
+<a href="course-detail.html?id=menaxhim" class="learning-card course-directory-card" data-course-card><i class="fa-solid fa-users-gear"></i><h3>Menaxhim</h3><p>Parimet kryesore të drejtimit të organizatave.</p><div class="chapter-tags"><span>Planifikimi</span><span>Organizimi</span><span>Lidershipi dhe kontrolli</span></div><div class="progress-bar"><span style="width:80%"></span></div><small>Hap kursin</small></a>
+<a href="course-detail.html?id=inovacion" class="learning-card course-directory-card" data-course-card><i class="fa-solid fa-lightbulb"></i><h3>Inovacion</h3><p>Krijimi dhe menaxhimi i ideve të reja në biznes dhe teknologji.</p><div class="chapter-tags"><span>Llojet e inovacionit</span><span>Open innovation</span><span>Zbatimi i inovacionit</span></div><div class="progress-bar"><span style="width:87%"></span></div><small>Hap kursin</small></a>
+<a href="course-detail.html?id=shkrim-akademik" class="learning-card course-directory-card" data-course-card><i class="fa-solid fa-pen-nib"></i><h3>Shkrim Akademik</h3><p>Strukturimi i punimeve akademike dhe citimi i burimeve.</p><div class="chapter-tags"><span>Struktura e punimit</span><span>Parafrazimi dhe citimi</span><span>Bibliografia</span></div><div class="progress-bar"><span style="width:59%"></span></div><small>Hap kursin</small></a>
+<a href="course-detail.html?id=ceshtje-ligjore" class="learning-card course-directory-card" data-course-card><i class="fa-solid fa-scale-balanced"></i><h3>Çështje Ligjore të Informatikës</h3><p>Aspekte ligjore dhe etike të teknologjisë së informacionit.</p><div class="chapter-tags"><span>Pronësia intelektuale</span><span>Privatësia dhe të dhënat personale</span><span>Krimi kibernetik</span></div><div class="progress-bar"><span style="width:66%"></span></div><small>Hap kursin</small></a>
+<a href="course-detail.html?id=arkitekture-kompjuteri" class="learning-card course-directory-card" data-course-card><i class="fa-solid fa-microchip"></i><h3>Arkitekturë Kompjuteri</h3><p>Komponentët kryesorë të kompjuterit dhe funksionimi i tyre.</p><div class="chapter-tags"><span>CPU dhe memoria</span><span>Sistemi i hyrje-daljes</span><span>Instruksionet dhe performanca</span></div><div class="progress-bar"><span style="width:73%"></span></div><small>Hap kursin</small></a>
+<a href="course-detail.html?id=hyrje-ekonomi" class="learning-card course-directory-card" data-course-card><i class="fa-solid fa-building-columns"></i><h3>Hyrje në Ekonomi</h3><p>Parimet bazë të ekonomisë dhe vendimmarrjes ekonomike.</p><div class="chapter-tags"><span>Konceptet bazë ekonomike</span><span>Tregjet dhe çmimet</span><span>Roli i shtetit në ekonomi</span></div><div class="progress-bar"><span style="width:80%"></span></div><small>Hap kursin</small></a>
+<a href="course-detail.html?id=hyrje-informatike" class="learning-card course-directory-card" data-course-card><i class="fa-solid fa-laptop-code"></i><h3>Hyrje në Informatikë</h3><p>Konceptet themelore të teknologjisë së informacionit.</p><div class="chapter-tags"><span>Sistemet kompjuterike</span><span>Software dhe hardware</span><span>Rrjetet dhe interneti</span></div><div class="progress-bar"><span style="width:87%"></span></div><small>Hap kursin</small></a>
+<a href="course-detail.html?id=ai" class="learning-card course-directory-card" data-course-card><i class="fa-solid fa-brain"></i><h3>Artificial Intelligence</h3><p>Konceptet kryesore të AI, Machine Learning dhe NLP.</p><div class="chapter-tags"><span>Hyrje në Inteligjencën Artificiale</span><span>Machine Learning basics</span><span>Natural Language Processing</span></div><div class="progress-bar"><span style="width:59%"></span></div><small>Hap kursin</small></a></div>
+      </section>
+      <footer class="dashboard-footer"><p>© 2026 AI Mentor. Platformë mësimore e bazuar në Inteligjencë Artificiale.</p></footer>
+    </main>
+  </div>
+  <a href="chatbot.html" class="floating-chatbot" aria-label="Hap AI Chat"><i class="fa-solid fa-robot"></i></a>
+  <script src="js/script.js"></script>
+  <script src="js/courses-data.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

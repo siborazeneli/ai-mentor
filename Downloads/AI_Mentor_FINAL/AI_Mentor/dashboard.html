@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | AI Mentor</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+</head>
+<body>
+  <div class="dashboard-layout">
+    <aside class="sidebar">
+  <div class="sidebar-logo"><i class="fa-solid fa-brain"></i><span>AI Mentor</span></div>
+  <nav class="sidebar-menu">
+    <a href="dashboard.html" class="menu-item active"><i class="fa-solid fa-house"></i><span>Dashboard</span></a>
+    <a href="courses.html" class="menu-item "><i class="fa-solid fa-book-open"></i><span>Kurse</span></a>
+    <a href="chatbot.html" class="menu-item "><i class="fa-solid fa-robot"></i><span>AI Chat</span></a>
+    <a href="pdf-chat.html" class="menu-item "><i class="fa-solid fa-file-pdf"></i><span>PDF Chat</span></a>
+    <a href="quiz.html" class="menu-item "><i class="fa-solid fa-circle-question"></i><span>Quiz AI</span></a>
+    <a href="language-tutor.html" class="menu-item "><i class="fa-solid fa-language"></i><span>Language Tutor</span></a>
+    <a href="analytics.html" class="menu-item "><i class="fa-solid fa-chart-line"></i><span>Analytics</span></a>
+    <a href="settings.html" class="menu-item "><i class="fa-solid fa-gear"></i><span>Settings</span></a>
+  </nav>
+  <button class="logout-btn" onclick="logoutUser()"><i class="fa-solid fa-right-from-bracket"></i><span>Dil</span></button>
+</aside>
+    <main class="dashboard-main">
+      
+      <header class="dashboard-header"><div><p class="dashboard-label">Platformë mësimore me AI</p><h1>Dashboard</h1></div><div class="header-actions">
+  <div class="notification-wrapper">
+    <button class="notification-btn" id="notificationBtn"><i class="fa-solid fa-bell"></i></button>
+    <div class="notifications-panel" id="notificationsPanel">
+      <h4>Njoftime</h4>
+      <p>Ke një kuiz të rekomanduar për sot.</p>
+      <p>Progresi javor është përmirësuar me 12%.</p>
+      <p>AI Mentor sugjeron të përsërisësh temat e SQL.</p>
+    </div>
+  </div>
+  <div class="profile-wrapper">
+    <button class="profile-button" id="profileBtn"><span data-user-initial>S</span></button>
+    <div class="profile-panel" id="profilePanel">
+      <h4 data-user-name>Student</h4>
+      <p data-user-email>student@example.com</p>
+      <a href="settings.html">Profili</a>
+      <button onclick="logoutUser()">Dil</button>
+    </div>
+  </div>
+</div></header>
+      <section class="dashboard-section active-section">
+        <div class="overview-grid">
+          <div class="welcome-card"><p class="badge">AI Recommendation</p><h2>Vazhdo kursin Databaza</h2><p>Bazuar në progresin tënd, rekomandohet të përsërisësh SQL JOIN dhe më pas të zhvillosh një kuiz praktik.</p><a href="course-detail.html?id=databaza" class="dashboard-btn">Vazhdo mësimin</a></div>
+          <div class="ai-orb-card"><div class="ai-orb"></div><h3>AI Mentor Active</h3><p>Asistenti inteligjent është gati të të ndihmojë.</p></div>
+        </div>
+        <div class="stats-cards"><div class="dash-card"><i class="fa-solid fa-book"></i><h3>23</h3><p>Kurse aktive</p></div><div class="dash-card"><i class="fa-solid fa-check-circle"></i><h3>12</h3><p>Kuize të përfunduara</p></div><div class="dash-card"><i class="fa-solid fa-chart-simple"></i><h3>84%</h3><p>Progres total</p></div><div class="dash-card"><i class="fa-solid fa-fire"></i><h3>7</h3><p>Ditë aktive</p></div></div>
+        <div class="quick-access-grid"><a href="courses.html" class="quick-card"><i class="fa-solid fa-book-open"></i><h3>Kurse</h3><p>Akseso lëndët dhe kapitujt e studimit.</p></a><a href="chatbot.html" class="quick-card"><i class="fa-solid fa-robot"></i><h3>AI Chat</h3><p>Pyet asistentin për ndihmë në studim.</p></a><a href="pdf-chat.html" class="quick-card"><i class="fa-solid fa-file-pdf"></i><h3>PDF Chat</h3><p>Ngarko dokumente dhe merr analizë të dokumentit.</p></a><a href="quiz.html" class="quick-card"><i class="fa-solid fa-circle-question"></i><h3>Quiz AI</h3><p>Gjenero kuize sipas lëndës.</p></a></div>
+        <div class="content-grid dashboard-lower"><div class="panel-card"><h3>Kurset e fundit</h3><div class="course-row"><span>Databaza</span><div class="progress-bar"><span style="width:68%"></span></div><small>68%</small></div><div class="course-row"><span>Programim në Web</span><div class="progress-bar"><span style="width:74%"></span></div><small>74%</small></div><div class="course-row"><span>Statistikë e Zbatuar</span><div class="progress-bar"><span style="width:84%"></span></div><small>84%</small></div></div><div class="panel-card"><h3>Aktiviteti javor</h3><div class="activity-bars"><span style="height:45%"></span><span style="height:70%"></span><span style="height:55%"></span><span style="height:90%"></span><span style="height:65%"></span><span style="height:80%"></span><span style="height:50%"></span></div><div class="days"><small>Hën</small><small>Mar</small><small>Mër</small><small>Enj</small><small>Pre</small><small>Sht</small><small>Die</small></div></div></div>
+      </section>
+      <footer class="dashboard-footer"><p>© 2026 AI Mentor. Platformë mësimore e bazuar në Inteligjencë Artificiale.</p></footer>
+    </main>
+  </div>
+  <a href="chatbot.html" class="floating-chatbot" aria-label="Hap AI Chat"><i class="fa-solid fa-robot"></i></a>
+  <script src="js/script.js"></script>
+  <script src="js/courses-data.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
